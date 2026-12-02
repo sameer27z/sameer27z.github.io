@@ -62,7 +62,7 @@ h1{font-size:clamp(48px,7vw,88px);line-height:.98;letter-spacing:-4px;font-weigh
 h1 span{color:var(--red);text-shadow:0 0 26px rgba(255,23,56,.22)}
 .role{font-size:clamp(19px,2.5vw,27px);font-weight:600;margin-bottom:16px}
 .tagline{color:var(--muted);font-size:16px;max-width:540px;border-left:3px solid var(--red);padding-left:17px}
-.code-card{max-width:470px;margin-top:22px;padding:15px 20px 18px;background:linear-gradient(145deg,#171719,#0c0c0d);border:1px solid #343438;border-radius:12px;box-shadow:inset 3px 0 0 var(--red)}
+.code-card{max-width:470px;margin-top:22px;padding:15px 20px 18px;background:linear-gradient(145deg,#171719,#0c0c0d);border:1px solid #343438;border-radius:12px;box-shadow:inset 3px 0 0 var(--red),0 0 18px rgba(255,23,56,.08)}
 .code-dots{display:flex;gap:7px;margin-bottom:12px}.code-dots i{width:9px;height:9px;border-radius:50%;background:#ff5265}.code-dots i:nth-child(2){background:#e9b949}.code-dots i:nth-child(3){background:#46c66a}
 .code-card pre{font:14px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace;color:#f3f3f3;white-space:pre-wrap}.code-key{color:#ff4260}
 .code-card + .tagline{margin-top:18px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
@@ -70,11 +70,11 @@ h1 span{color:var(--red);text-shadow:0 0 26px rgba(255,23,56,.22)}
 .btn-primary{background:var(--red);color:white;box-shadow:0 0 20px rgba(255,23,56,.18)}
 .btn-secondary{border:1px solid #555;color:#eee}
 .btn-secondary:hover{border-color:var(--red);color:white}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
 .tag{border:1px solid #303034;background:linear-gradient(145deg,#171719,#0d0d0e);padding:10px 14px;border-radius:9px;color:#ddd;font-size:12px}
 .tag i{font-style:normal;color:var(--red);margin-right:7px}
 .portrait-wrap{position:relative;display:flex;justify-content:center;align-items:center;min-height:490px}
-.portrait-glow{position:absolute;z-index:2;width:min(440px,100%);height:500px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:0;pointer-events:none;filter:blur(15px);background:radial-gradient(ellipse 38% 34% at 0% 0%,rgba(255,0,42,.25) 0%,rgba(190,0,34,.14) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 100% 0%,rgba(255,0,42,.25) 0%,rgba(190,0,34,.14) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 0% 100%,rgba(255,0,42,.25) 0%,rgba(190,0,34,.14) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 100% 100%,rgba(255,0,42,.25) 0%,rgba(190,0,34,.14) 38%,transparent 100%)}
+.portrait-glow{position:absolute;z-index:2;width:min(440px,100%);height:500px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:0;pointer-events:none;filter:blur(15px);background:radial-gradient(ellipse 38% 34% at 0% 0%,rgba(255,0,42,.20) 0%,rgba(190,0,34,.11) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 100% 0%,rgba(255,0,42,.20) 0%,rgba(190,0,34,.11) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 0% 100%,rgba(255,0,42,.20) 0%,rgba(190,0,34,.11) 38%,transparent 100%),radial-gradient(ellipse 38% 34% at 100% 100%,rgba(255,0,42,.20) 0%,rgba(190,0,34,.11) 38%,transparent 100%)}
 .portrait{position:relative;z-index:1;width:min(440px,100%);height:500px;object-fit:cover;object-position:center 24%;border-radius:0;filter:grayscale(100%) contrast(1.08);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
 .section{padding:88px 0;border-top:1px solid var(--line)}
 .eyebrow{color:var(--red);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase;margin-bottom:14px}
@@ -101,7 +101,7 @@ footer{padding:28px 0;color:#888;font-size:12px;border-top:1px solid var(--line)
  .container{width:min(100% - 34px,1160px)}
  .navlinks{display:none}.mobile-menu{display:block}.nav-cta{display:none}
  .hero{grid-template-columns:1fr;gap:10px;padding:65px 0 50px}
- .hero-copy{order:1}.portrait-wrap{order:2;min-height:440px;margin-top:4px}
+ .hero-copy{order:1}.portrait-wrap{order:2;min-height:440px;margin-top:0}
  .portrait-glow{width:min(380px,96%);height:455px;top:50%;filter:blur(14px)}
  .portrait{height:455px;width:min(380px,96%);object-position:center 22%;filter:grayscale(100%) contrast(1.1);mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%)}
  .cards{grid-template-columns:repeat(2,1fr)}
