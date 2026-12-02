@@ -1,24 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="u1xV8cA9bsOxYRwEeKiBCud5JBrEvB4b_1uUEXjlv0U" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>MD SAMEER (@sameer27z) | Official Website</title>
-<meta name="description" content="Official website of MD SAMEER (@sameer27z), A BTech Computer Science and AI & ML student passionate about technology, software development and entrepreneurship.">
+<meta name="description" content="Official website of MD SAMEER (@sameer27z), a BTech Computer Science and AI & ML student interested in technology, software development and entrepreneurship.">
 <meta name="author" content="MD SAMEER">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#f8f7f4">
-
+<meta name="theme-color" content="#080808">
 <link rel="canonical" href="https://sameer27z.github.io/">
-
-<meta property="og:title" content="MD SAMEER | Official Website">
-<meta property="og:description" content="Building. Learning. Evolving.">
+<meta property="og:title" content="MD SAMEER (@sameer27z) | Official Website">
+<meta property="og:description" content="Exploring technology. Building the future.">
 <meta property="og:url" content="https://sameer27z.github.io/">
 <meta property="og:type" content="website">
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +21,7 @@
   "name": "MD SAMEER",
   "alternateName": "sameer27z",
   "url": "https://sameer27z.github.io/",
-  "description": "BTech CSE AI and ML student, aspiring developer and technology enthusiast.",
+  "description": "BTech CSE (AI & ML) student interested in technology, software development and entrepreneurship.",
   "sameAs": [
     "https://github.com/sameer27z",
     "https://linkedin.com/in/sameer27z",
@@ -34,486 +29,178 @@
   ]
 }
 </script>
-
 <style>
-:root {
-  --bg: #f8f7f4;
-  --text: #191919;
-  --muted: #77746e;
-  --line: #e7e4dd;
-  --accent: #a18b6b;
-  --soft: #efede7;
+:root{
+  --bg:#080808;--panel:#111112;--panel2:#151516;--text:#f5f5f5;
+  --muted:#a3a3a8;--line:#29292d;--red:#ff1738;--red2:#b90025;
+  --glow:0 0 28px rgba(255,23,56,.28)
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 28%,rgba(160,0,28,.13),transparent 34%),radial-gradient(ellipse at 0 75%,rgba(255,23,56,.07),transparent 30%)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,calc(100% - 48px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:850;font-size:20px;letter-spacing:.5px}
+.brand b{color:var(--red)}
+.navlinks{display:flex;gap:30px;color:#c8c8cc;font-size:13px}
+.navlinks a:hover,.social a:hover{color:var(--red)}
+.nav-cta{border:1px solid var(--red);padding:9px 16px;border-radius:7px;color:#fff;font-size:12px}
+.nav-cta:hover,.btn-primary:hover{box-shadow:var(--glow);background:var(--red2)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:24px;padding:72px 0 80px;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:#ddd;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:22px}
+.dot{width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 14px var(--red)}
+h1{font-size:clamp(48px,7vw,88px);line-height:.98;letter-spacing:-4px;font-weight:850;margin-bottom:20px}
+h1 span{color:var(--red);text-shadow:0 0 26px rgba(255,23,56,.22)}
+.role{font-size:clamp(19px,2.5vw,27px);font-weight:600;margin-bottom:16px}
+.tagline{color:var(--muted);font-size:16px;max-width:540px;border-left:3px solid var(--red);padding-left:17px}
+.code-card{max-width:470px;margin-top:22px;padding:15px 20px 18px;background:linear-gradient(145deg,#171719,#0c0c0d);border:1px solid #343438;border-radius:12px;box-shadow:inset 3px 0 0 var(--red)}
+.code-dots{display:flex;gap:7px;margin-bottom:12px}.code-dots i{width:9px;height:9px;border-radius:50%;background:#ff5265}.code-dots i:nth-child(2){background:#e9b949}.code-dots i:nth-child(3){background:#46c66a}
+.code-card pre{font:14px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace;color:#f3f3f3;white-space:pre-wrap}.code-key{color:#ff4260}
+.code-card + .tagline{margin-top:18px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:8px;font-size:13px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--red);color:white;box-shadow:0 0 20px rgba(255,23,56,.18)}
+.btn-secondary{border:1px solid #555;color:#eee}
+.btn-secondary:hover{border-color:var(--red);color:white}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.tag{border:1px solid #303034;background:linear-gradient(145deg,#171719,#0d0d0e);padding:10px 14px;border-radius:9px;color:#ddd;font-size:12px}
+.tag i{font-style:normal;color:var(--red);margin-right:7px}
+.portrait-wrap{position:relative;display:flex;justify-content:center;align-items:center;min-height:490px}
+.portrait-ring{position:absolute;width:min(430px,90%);aspect-ratio:1;border:1px solid rgba(255,23,56,.55);border-radius:50%;box-shadow:0 0 45px rgba(255,23,56,.08),inset 0 0 40px rgba(255,23,56,.05)}
+.portrait{position:relative;width:min(440px,100%);height:500px;object-fit:cover;object-position:center 24%;border-radius:220px 220px 24px 24px;filter:grayscale(100%) contrast(1.06);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+.portrait-wrap:after{content:"";position:absolute;inset:8% 4% 13%;border-radius:50%;pointer-events:none;box-shadow:inset -12px 0 28px rgba(255,23,56,.14)}
+.orbit{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 18px var(--red);top:16%;right:12%}
+.section{padding:88px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--red);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(30px,4vw,46px);letter-spacing:-1.5px;line-height:1.15;margin-bottom:22px}
+.lead{color:#c5c5ca;font-size:16px;max-width:760px;line-height:1.9}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.about-note{font-size:22px;font-weight:650;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.card{background:linear-gradient(145deg,#171719,#0d0d0e);border:1px solid #2d2d32;border-radius:12px;padding:22px;min-height:150px;transition:.22s}
+.card:hover{transform:translateY(-5px);border-color:var(--red);box-shadow:var(--glow)}
+.card .num{color:var(--red);font-size:12px;font-weight:800}
+.card h3{font-size:16px;margin:14px 0 7px}
+.card p{font-size:12px;color:var(--muted)}
+.project{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.project h3{font-size:17px}.project p{font-size:13px;color:var(--muted)}
+.arrow{color:var(--red);font-size:24px}
+.connect{background:linear-gradient(135deg,#171719,#0c0c0d);border:1px solid #303034;border-radius:16px;padding:36px;margin-top:24px}
+.social{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.social a{border:1px solid #414146;border-radius:8px;padding:11px 16px;font-size:13px;transition:.2s}
+.social a:hover{border-color:var(--red);box-shadow:var(--glow)}
+footer{padding:28px 0;color:#888;font-size:12px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){
+ .container{width:min(100% - 34px,1160px)}
+ .navlinks{gap:14px;font-size:11px}.nav-cta{display:none}
+ .hero{grid-template-columns:1fr;gap:10px;padding:65px 0 50px}
+ .hero-copy{order:1}.portrait-wrap{order:2;min-height:390px;margin-top:8px}
+ .portrait{height:410px;width:min(340px,90%)}
+ .portrait-ring{width:min(330px,90%)}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .about-grid{grid-template-columns:1fr;gap:18px}
+ .section{padding:66px 0}
 }
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.container {
-  width: min(100% - 48px, 1050px);
-  margin: auto;
-}
-
-/* NAVIGATION */
-
-nav {
-  min-height: 82px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid var(--line);
-}
-
-.brand {
-  font-size: 17px;
-  font-weight: bold;
-  letter-spacing: 1.5px;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.nav-links a:hover { color: var(--accent); }
-
-/* HERO */
-
-.hero {
-  padding: 130px 0 120px;
-  max-width: 850px;
-}
-
-.eyebrow, .section-label {
-  color: var(--accent);
-  font-size: 11px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  font-weight: bold;
-}
-
-h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(55px, 10vw, 100px);
-  font-weight: normal;
-  line-height: 1.1;
-  letter-spacing: -4px;
-  margin: 28px 0;
-}
-
-h1 span { color: var(--accent); }
-
-.hero-description {
-  color: var(--muted);
-  max-width: 570px;
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-.hero-links {
-  display: flex;
-  gap: 25px;
-  margin-top: 35px;
-  align-items: center;
-}
-
-.primary-link {
-  background: var(--text);
-  color: white;
-  padding: 13px 24px;
-  font-size: 12px;
-  border-radius: 3px;
-}
-
-.text-link {
-  font-size: 12px;
-  border-bottom: 1px solid var(--text);
-  padding-bottom: 4px;
-}
-
-/* SECTIONS */
-
-section {
-  padding: 75px 0;
-  border-top: 1px solid var(--line);
-}
-
-.section-label { margin-bottom: 22px; }
-
-h2 {
-  font-family: Georgia, serif;
-  font-size: 38px;
-  font-weight: normal;
-  letter-spacing: -1px;
-  margin-bottom: 24px;
-}
-
-.section-text {
-  max-width: 650px;
-  color: var(--muted);
-  font-size: 15px;
-  line-height: 2;
-}
-
-/* ABOUT */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 60px;
-}
-
-.about-note {
-  font-family: Georgia, serif;
-  font-size: 23px;
-  line-height: 1.5;
-}
-
-/* INTERESTS */
-
-.interests {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  margin-top: 35px;
-}
-
-.interest {
-  background: var(--bg);
-  padding: 25px;
-}
-
-.interest h3 {
-  font-size: 14px;
-  margin-bottom: 7px;
-}
-
-.interest p {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-/* PROJECTS */
-
-.project-card {
-  padding: 28px 0;
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.project-card h3 { font-size: 16px; }
-
-.project-card p {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.project-arrow {
-  font-size: 22px;
-  color: var(--accent);
-}
-
-/* CONNECT */
-
-.connect-box {
-  background: var(--soft);
-  padding: 45px;
-  margin-top: 15px;
-}
-
-.social-links {
-  display: flex;
-  gap: 13px;
-  flex-wrap: wrap;
-  margin-top: 30px;
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 17px;
-  border: 1px solid #d8d3c9;
-  border-radius: 4px;
-  font-size: 12px;
-  transition: .2s;
-}
-
-.social-link:hover {
-  background: var(--text);
-  color: white;
-  border-color: var(--text);
-  transform: translateY(-2px);
-}
-
-.social-link svg {
-  width: 17px;
-  height: 17px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.social-link .filled {
-  fill: currentColor;
-  stroke: none;
-}
-
-/* FOOTER */
-
-footer {
-  border-top: 1px solid var(--line);
-  padding: 30px 0;
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-  .container {
-    width: min(100% - 36px, 1050px);
-  }
-
-  nav {
-    min-height: 70px;
-  }
-
-  .nav-links {
-    gap: 12px;
-    font-size: 10px;
-  }
-
-  .hero {
-    padding: 95px 0 85px;
-  }
-
-  h1 { letter-spacing: -2px; }
-
-  section { padding: 60px 0; }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .interests { grid-template-columns: 1fr; }
-
-  .connect-box { padding: 27px; }
-
-  h2 { font-size: 32px; }
+@media(max-width:480px){
+ .container{width:calc(100% - 30px)}
+ nav{height:66px}.brand{font-size:17px}.navlinks{gap:10px;font-size:10px}
+ h1{letter-spacing:-2.5px;font-size:54px}
+ .role{font-size:19px}.tagline{font-size:14px}
+ .portrait-wrap{min-height:340px}.portrait{height:360px;width:min(300px,95%)}
+ .cards{gap:9px}.card{padding:16px;min-height:138px}
+ .connect{padding:23px}
 }
 </style>
 </head>
-
 <body>
-
-<div class="container">
-
-<nav>
-  <a href="#" class="brand">MD SAMEER.</a>
-
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#interests">Interests</a>
-    <a href="#projects">Projects</a>
-    <a href="#connect">Connect</a>
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#home"><b>&lt;/&gt;</b> MD SAMEER</a>
+      <div class="navlinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#connect">Contact</a>
+      </div>
+      <a class="nav-cta" href="#connect">LET'S CONNECT ↗</a>
+    </nav>
   </div>
-</nav>
-
-<main>
-
-<div class="hero">
-  <p class="eyebrow">THE OFFICIAL DIGITAL SPACE</p>
-
-  <h1>MD <span>SAMEER.</span></h1>
-
-  <p class="hero-description">
-    A curious mind with an interest in technology,
-    creativity and entrepreneurship. Learning,
-    exploring and building my way forward.
-  </p>
-
-  <div class="hero-links">
-    <a href="#about" class="primary-link">Discover more ↗</a>
-    <a href="#connect" class="text-link">Connect with me</a>
-  </div>
-</div>
-
-<section id="about">
-  <div class="about-grid">
-    <div>
-      <p class="section-label">01 / ABOUT ME</p>
-      <h2>A little about myself.</h2>
+</header>
+<main class="container">
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span> DEVELOPER · AI/ML ENTHUSIAST</p>
+      <h1>MD <span>SAMEER</span></h1>
+      <p class="role">CSE Undergrad &#39;29</p>
+      <div class="code-card" aria-label="Personal motto written as code">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <pre><span class="code-key">while</span> (alive) {
+    trustAllah();
+    learn();
+    build();
+}</pre>
+      </div>
+      <p class="tagline">Faith in heart. Technology in mind.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+        <a class="btn btn-secondary" href="#about">About me</a>
+      </div>
+      <div class="tags">
+        <span class="tag"><i>⌘</i> Web Development</span>
+        <span class="tag"><i>✳</i> AI / ML</span>
+        <span class="tag"><i>▱</i> Data Structures</span>
+        <span class="tag"><i>↗</i> Entrepreneurship</span>
+      </div>
     </div>
-
-    <div>
-      <p class="about-note">
-        I'm MD SAMEER, known online as sameer27z.
-      </p>
-      <br>
-      <p class="section-text">
-        I'm currently pursuing BTech in Computer
-        Science and Engineering (AI & ML).
-
-        I'm interested in understanding how technology
-        works, developing new skills and turning ideas
-        into meaningful projects.
-
-        This website represents my journey, interests
-        and digital identity.
-      </p>
+    <div class="portrait-wrap" aria-label="Portrait of MD SAMEER">
+      <div class="portrait-ring"></div><span class="orbit"></span>
+      <img class="portrait" src="profile.jpg" alt="Portrait of MD SAMEER">
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="interests">
-  <p class="section-label">02 / WHAT I EXPLORE</p>
-  <h2>Areas of interest.</h2>
-
-  <div class="interests">
-    <div class="interest">
-      <h3>01. Technology</h3>
-      <p>Exploring technology and innovation.</p>
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div><p class="eyebrow">01 / ABOUT ME</p><h2>A little about my journey.</h2></div>
+      <div>
+        <p class="about-note">I'm MD SAMEER, known online as <span style="color:var(--red)">@sameer27z</span>.</p>
+        <p class="lead" style="margin-top:16px">I'm pursuing BTech in Computer Science and Engineering (AI &amp; ML). I'm interested in technology, software development and entrepreneurship. This is my personal space to share what I'm learning, exploring and building.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="interest">
-      <h3>02. Development</h3>
-      <p>Learning programming and software development.</p>
+  <section class="section" id="interests">
+    <p class="eyebrow">02 / WHAT I EXPLORE</p><h2>Curiosity drives my learning.</h2>
+    <p class="lead">A few areas I'm currently interested in and developing my skills around.</p>
+    <div class="cards">
+      <article class="card"><span class="num">01</span><h3>Web Development</h3><p>Learning to build useful, responsive web experiences.</p></article>
+      <article class="card"><span class="num">02</span><h3>AI &amp; Machine Learning</h3><p>Exploring intelligent systems and emerging technology.</p></article>
+      <article class="card"><span class="num">03</span><h3>Programming &amp; DSA</h3><p>Strengthening problem-solving and programming fundamentals.</p></article>
+      <article class="card"><span class="num">04</span><h3>Entrepreneurship</h3><p>Exploring ideas, brands and ways to create value.</p></article>
     </div>
+  </section>
 
-    <div class="interest">
-      <h3>03. Artificial Intelligence</h3>
-      <p>Exploring AI and machine learning.</p>
+  <section class="section" id="projects">
+    <p class="eyebrow">03 / MY WORK</p><h2>Projects &amp; learning.</h2>
+    <p class="lead">I'm building my skills step by step. You can explore my public repositories and follow along as I add new work.</p>
+    <div class="project">
+      <div><h3>GitHub Profile</h3><p>Repositories, experiments and development progress.</p></div>
+      <a class="arrow" href="https://github.com/sameer27z" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile">↗</a>
     </div>
+  </section>
 
-    <div class="interest">
-      <h3>04. Entrepreneurship</h3>
-      <p>Discovering ideas, brands and business opportunities.</p>
+  <section class="section" id="connect">
+    <p class="eyebrow">04 / CONNECT</p><h2>Find me around the web.</h2>
+    <p class="lead">Follow my learning journey and connect with me through my public profiles.</p>
+    <div class="connect">
+      <div class="social">
+        <a href="https://github.com/sameer27z" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://linkedin.com/in/sameer27z" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://instagram.com/sameer27z" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<section id="projects">
-  <p class="section-label">03 / MY WORK</p>
-  <h2>Projects & creations.</h2>
-
-  <p class="section-text">
-    A space for the things I create, learn and work on.
-    More projects will be added as my journey progresses.
-  </p>
-
-  <div class="project-card">
-    <div>
-      <h3>My GitHub Profile</h3>
-      <p>Explore my repositories and development journey.</p>
-    </div>
-
-    <a class="project-arrow"
-       href="https://github.com/sameer27z"
-       target="_blank"
-       rel="noopener noreferrer">↗</a>
-  </div>
-</section>
-
-<section id="connect">
-  <p class="section-label">04 / CONNECT</p>
-
-  <div class="connect-box">
-    <h2>Let's connect.</h2>
-
-    <p class="section-text">
-      Find me online and follow my journey.
-      I'm always open to meaningful connections,
-      collaborations and opportunities.
-    </p>
-
-    <div class="social-links">
-
-      <a class="social-link"
-         href="https://linkedin.com/in/sameer27z"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="LinkedIn profile">
-
-        <svg viewBox="0 0 24 24">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
-          <rect x="2" y="9" width="4" height="12"/>
-          <circle cx="4" cy="4" r="2"/>
-        </svg>
-        LinkedIn ↗
-      </a>
-
-      <a class="social-link"
-         href="https://instagram.com/sameer27z"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="Instagram profile">
-
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="3" width="18" height="18" rx="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle class="filled" cx="18" cy="6" r="1"/>
-        </svg>
-        Instagram ↗
-      </a>
-
-      <a class="social-link"
-         href="https://github.com/sameer27z"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="GitHub profile">
-
-        <svg viewBox="0 0 24 24">
-          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-        </svg>
-        GitHub ↗
-      </a>
-
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
-
-<footer>
-  <div class="footer-content">
-    <span>© 2026 MD SAMEER. All rights reserved.</span>
-    <span>Online as @sameer27z</span>
-  </div>
-</footer>
-
-</div>
+<footer><div class="container foot"><span>© 2026 MD SAMEER. All rights reserved.</span><span>Online as @sameer27z</span></div></footer>
 </body>
 </html>
